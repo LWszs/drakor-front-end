@@ -1,6 +1,7 @@
 import { Routes , Route} from "react-router"
 import MainLayout from "./Layout/MainLayout"
 import Home from "./Home"
+import ListMovie from "./ListMovie"
 
 function App() {
 
@@ -8,6 +9,7 @@ function App() {
     <Routes>
       <Route element={<MainLayout/>}>
         <Route path="/" element={<Home/>}/>
+        <Route path="/dramaPage/:genre" element={<ListMovie/>}/>
       </Route>
     </Routes>
   )

@@ -16,7 +16,7 @@ function MainHeader(){
     ];
 
     const listNavigationHamburger = [
-        {id: 1 , label : "All Drama" , link : "/AllDrama"},
+        {id: 1 , label : "All Drama" , link : "/dramaPage/All Drama"},
         {id: 2 , label : "Top Rated" , link : "/TopRated"},
         {id: 3 , label : "Year" , link : "/Year" , child : [
             {id : 1 , label : "2020" , link : "/2020"},
