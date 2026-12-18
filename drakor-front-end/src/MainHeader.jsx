@@ -1,7 +1,10 @@
 import { useState } from "react";
-import { Link } from "react-router";
+import { Link , useNavigate } from "react-router";
 
 function MainHeader(){
+
+    /* Navigate */
+    const navigate = useNavigate();
 
     /* STATE */
     const [buttonHamburger , setButtonHamburger] = useState(false);
@@ -99,9 +102,14 @@ function MainHeader(){
                                     "
                                 >
 
-                                    <Link to={child.link}>
+                                    <button 
+                                        onClick={() => {
+                                            setButtonHamburger(false);
+                                            navigate(child.link);
+                                        }}
+                                    >
                                         {child.label}
-                                    </Link>
+                                    </button>
 
                                 </li>
                             ))}
@@ -110,8 +118,11 @@ function MainHeader(){
 
                     </>
                     :
-                    <Link 
-                        to={label.link} 
+                    <button
+                        onClick={() => {
+                            setButtonHamburger(false);
+                            navigate(label.link);
+                        }}
                         className="
                             p-1 inline-block
                             hover:scale-110 hover:opacity-80
@@ -119,7 +130,7 @@ function MainHeader(){
                         "
                     >
                         {label.label}
-                    </Link>
+                    </button>
                 }
             </li>
         );
@@ -209,9 +220,17 @@ function MainHeader(){
             md:text-2xl lg:text-lg xl:text-2xl 
             whitespace-nowrap
         ">
-            <h1>
-                {"Se\u2764ulMate"}
-            </h1>
+            <button 
+                className="hover:opacity-70 active:opacity-50"
+                onClick={() => {
+                    setButtonHamburger(false);
+                    navigate("/");
+                }}
+            >
+                <h1 className="text-2xl font-bold lg:text-5xl">
+                    {"Se\u2764ulMate"}
+                </h1>
+            </button>
 
             <div className="flex items-center gap-5">
                 <Link to="/SignIn">
