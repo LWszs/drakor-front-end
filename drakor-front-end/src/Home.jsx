@@ -7,37 +7,37 @@ function Home(){
         {
             id: 1,
             title: "Can This Love Be Translated",
-            image: "KDRAMA COVER/Can This Love Be Translated.jpg",
+            image: "KDRAMA COVER/CanThisLoveBeTranslated.jpg",
             link: "/detailCanThisLoveBeTranslated"
         },
         {
             id: 2,
             title: "Business Proposal",
-            image: "KDRAMA COVER/Business Proposal.jpg",
+            image: "KDRAMA COVER/BusinessProposal.jpg",
             link: "/detailBusinessProposal"
         },
         {
             id: 3,
             title: "Hospital Playlist",
-            image: "KDRAMA COVER/Hospital Playlist.jpg",
+            image: "KDRAMA COVER/HospitalPlaylist.jpg",
             link: "/detailHospitalPlaylist"
         },
         {
             id: 4,
             title: "In Your Radiant Season",
-            image: "KDRAMA COVER/In Your Radiant Season.jpg",
+            image: "KDRAMA COVER/InYourRadiantSeason.jpg",
             link: "/detailInYourRadiantSeason"
         },
         {
             id: 5,
             title: "Itaewon Class",
-            image: "KDRAMA COVER/Itaewon Class.jpg",
+            image: "KDRAMA COVER/ItaewonClass.jpg",
             link: "/detailItaewonClass"
         },
         {
             id: 6,
             title: "A Shop for Killers",
-            image: "KDRAMA COVER/A Shop for Killers.jpg",
+            image: "KDRAMA COVER/AShopForKillers.jpg",
             link: "/detailAShopForKillers"
         },
         {
@@ -49,19 +49,19 @@ function Home(){
         {
             id: 8,
             title: "Alchemy of Souls",
-            image: "KDRAMA COVER/Alchemy of Souls.jpg",
+            image: "KDRAMA COVER/AlchemyOfSouls.jpg",
             link: "/detailAlchemyOfSouls"
         },
         {
             id: 9,
             title: "All of Us Are Dead",
-            image: "KDRAMA COVER/All of Us Are Dead.jpg",
+            image: "KDRAMA COVER/AllOfUsAreDead.jpg",
             link: "/detailAllOfUsAreDead"
         },
         {
             id: 10,
             title: "Flex X Cop",
-            image: "KDRAMA COVER/Flex X Cop.jpg",
+            image: "KDRAMA COVER/FlexXCop.jpg",
             link: "/detailFlexXCop"
         }
     ];
@@ -114,7 +114,7 @@ function Home(){
                         Favorite Drama
                     </p>
 
-                    <Link to="/allDramas">
+                    <Link to="/dramaPage/All Drama">
                         <button className="
                             bg-pink-button text-black 
                             px-6 py-2 rounded-lg mt-2 
