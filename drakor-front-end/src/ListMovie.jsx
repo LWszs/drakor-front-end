@@ -9,84 +9,84 @@ function ListMovie(){
             id: 1,
             title: "Business Proposal",
             genre: ["Comedy", "Romance"],
-            image: "/KDRAMA COVER/Business Proposal.jpg",
+            image: "/KDRAMA COVER/BusinessProposal.jpg",
             link: "/detailBusinessProposal"
         },
         {
             id: 2,
             title: "Can This Love Be Translated",
             genre: ["Comedy"],
-            image: "/KDRAMA COVER/Can This Love Be Translated.jpg",
+            image: "/KDRAMA COVER/CanThisLoveBeTranslated.jpg",
             link: "/detailCanThisLoveBeTranslated"
         },
         {
             id: 3,
             title: "Flex X Cop",
             genre: ["Action", "Comedy"],
-            image: "/KDRAMA COVER/Flex X Cop.jpg",
+            image: "/KDRAMA COVER/FlexXCop.jpg",
             link: "/detailFlexXCop"
         },
         {
             id: 4,
             title: "A Shop for Killers Season 2",
             genre: ["Action", "Thriller"],
-            image: "/KDRAMA COVER/A Shop for Killers Season 2.jpg",
+            image: "/KDRAMA COVER/AShopForKillersSeason2.jpg",
             link: "/detailAShopForKillersSeason2"
         },
         {
             id: 5,
             title: "A Shop for Killers",
             genre: ["Action", "Thriller"],
-            image: "/KDRAMA COVER/A Shop for Killers.jpg",
+            image: "/KDRAMA COVER/AShopForKillers.jpg",
             link: "/detailAShopForKillers"
         },
         {
             id: 6,
             title: "Hospital Playlist 2",
             genre: ["Drama", "Slice of Life"],
-            image: "/KDRAMA COVER/Hospital Playlist 2.jpg",
+            image: "/KDRAMA COVER/HospitalPlaylist2.jpg",
             link: "/detailHospitalPlaylist2"
         },
         {
             id: 7,
             title: "Hospital Playlist",
             genre: ["Slice of Life"],
-            image: "/KDRAMA COVER/Hospital Playlist.jpg",
+            image: "/KDRAMA COVER/HospitalPlaylist.jpg",
             link: "/detailHospitalPlaylist"
         },
         {
             id: 8,
             title: "In Your Radiant Season",
             genre: ["Drama"],
-            image: "/KDRAMA COVER/In Your Radiant Season.jpg",
+            image: "/KDRAMA COVER/InYourRadiantSeason.jpg",
             link: "/detailInYourRadiantSeason"
         },
         {
             id: 9,
             title: "Itaewon Class",
             genre: ["Drama", "Slice of Life"],
-            image: "/KDRAMA COVER/Itaewon Class.jpg",
+            image: "/KDRAMA COVER/ItaewonClass.jpg",
             link: "/detailItaewonClass"
         },
         {
             id: 10,
             title: "Alchemy of Souls; Light and Shadow",
             genre: ["Fantasy", "Romance"],
-            image: "/KDRAMA COVER/Alchemy of Souls; Light and Shadow.jpg",
+            image: "/KDRAMA COVER/AlchemyOfSoulsLightAndShadow.jpg",
             link: "/detailAlchemyOfSoulsLightAndShadow"
         },
         {
             id: 11,
             title: "Alchemy of Souls",
             genre: ["Fantasy", "Romance"],
-            image: "/KDRAMA COVER/Alchemy of Souls.jpg",
+            image: "/KDRAMA COVER/AlchemyOfSouls.jpg",
             link: "/detailAlchemyOfSouls"
         },
         {
             id: 12,
             title: "Hellbound 2",
             genre: ["Fantasy", "Horror"],
-            image: "/KDRAMA COVER/Hellbound 2.jpg",
+            image: "/KDRAMA COVER/Hellbound2.jpg",
             link: "/detailHellbound2"
         },
         {
@@ -100,7 +100,7 @@ function ListMovie(){
             id: 14,
             title: "All of Us Are Dead",
             genre: ["Horror", "Thriller"],
-            image: "/KDRAMA COVER/All of Us Are Dead.jpg",
+            image: "/KDRAMA COVER/AllOfUsAreDead.jpg",
             link: "/detailAllOfUsAreDead"
         }
     ];

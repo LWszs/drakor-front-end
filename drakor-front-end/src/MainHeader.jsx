@@ -29,14 +29,14 @@ function MainHeader(){
             {id : 5 , label : "2026" , link : "/2026"},
         ]},
         {id: 4 , label : "Genre" , link : "/Genre" , child : [
-            { id: 1, label: "Action", link: "/Action" },
-            { id: 2, label: "Comedy", link: "/Comedy" },
-            { id: 3, label: "Drama", link: "/Drama" },
-            { id: 4, label: "Fantasy", link: "/Fantasy" },
-            { id: 5, label: "Horror", link: "/Horror" },
-            { id: 6, label: "Romance", link: "/Romance" },
-            { id: 7, label: "Slice of Life", link: "/Slice" },
-            { id: 8, label: "Thriller", link: "/Thriller" }
+            { id: 1, label: "Action", link: "/dramaPage/Action" },
+            { id: 2, label: "Comedy", link: "/dramaPage/Comedy" },
+            { id: 3, label: "Drama", link: "/dramaPage/Drama" },
+            { id: 4, label: "Fantasy", link: "/dramaPage/Fantasy" },
+            { id: 5, label: "Horror", link: "/dramaPage/Horror" },
+            { id: 6, label: "Romance", link: "/dramaPage/Romance" },
+            { id: 7, label: "Slice of Life", link: "/dramaPage/Slice of Life" },
+            { id: 8, label: "Thriller", link: "/dramaPage/Thriller" }
         ]},
         {id: 5 , label : "Actor/Actress" , link : "/Actress"},
     ];
