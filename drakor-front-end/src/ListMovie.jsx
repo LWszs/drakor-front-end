@@ -106,14 +106,14 @@ function ListMovie(){
     ];
 
     /* Params */
-    const { genre } = useParams();  
+    const { title } = useParams();  
     
     /* Filter Movie by Genre */
-    const filteredMovies = genre === "All Drama" ? 
+    const filteredMovies = title === "All Drama" ? 
         allMovies 
         : 
         allMovies.filter((movie) => 
-            movie.genre.includes(genre)
+            movie.genre.includes(title)
         );
 
     /* Render List */
@@ -138,7 +138,7 @@ function ListMovie(){
     return(
         <main className="w-full max-w-full px-4 sm:px-8 py-8">
             <section className="font-bold text-xs sm:text-sm text-blue-heading truncate">
-                <h2 className="text-2xl md:text-3xl font-bold text-blue-heading mb-6">{genre}</h2>
+                <h2 className="text-2xl md:text-3xl font-bold text-blue-heading mb-6">{title}</h2>
                 <ul className="grid grid-cols-2 xsm:grid-cols-3 sm:grid-cols-4 lg:grid-cols-5 justify-items-center gap-4 sm:gap-6">
                     {renderMovie}
                 </ul>

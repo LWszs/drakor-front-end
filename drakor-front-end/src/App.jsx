@@ -9,7 +9,7 @@ function App() {
     <Routes>
       <Route element={<MainLayout/>}>
         <Route path="/" element={<Home/>}/>
-        <Route path="/dramaPage/:genre" element={<ListMovie/>}/>
+        <Route path="/dramaPage/:title" element={<ListMovie/>}/>
       </Route>
     </Routes>
   )
