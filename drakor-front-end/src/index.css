@@ -1,6 +1,9 @@
 @import "tailwindcss";
 
 @theme{
+    --background-image-main-mobile: url("gif.gif");
+    --background-image-main-tablet: url("hehe.gif");
+    --background-image-main-desktop: url("tes2.jpeg");
     --font-main: "Inter", "Roboto";
     --color-blue-text: #2D4B75;
     --color-blue-heading: #1B2A4A;
