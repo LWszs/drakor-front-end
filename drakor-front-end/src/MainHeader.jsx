@@ -51,7 +51,7 @@ function MainHeader(){
         );
     });
 
-    const hamburgerNavRender = listNavigationHamburger.map((label) => {
+    const hamburgerNavRenderMobile = listNavigationHamburger.map((label) => {
         return(
             <li 
                 key={label.id} 
@@ -83,7 +83,7 @@ function MainHeader(){
                             </span>
                         </button>
 
-                        <ol className={`
+                        <ul className={`
                             overflow-hidden transition-all duration-300
                             ${label.label === "Year" && yearRotate ? "max-h-none max-w-none" : "max-h-0 max-w-0 "}
                             ${label.label === "Genre" && genreRotate ? "max-h-none max-w-none" : "max-h-0 max-w-0 "}
@@ -106,7 +106,7 @@ function MainHeader(){
                                 </li>
                             ))}
 
-                        </ol>
+                        </ul>
 
                     </>
                     :
@@ -125,6 +125,68 @@ function MainHeader(){
         );
     });
 
+    const hamburgerNavRenderPc = listNavigationHamburger.map((label) => {
+        return(
+            <li key={label.id} className="relative">
+                {label.child ?
+                    <>
+                        <button 
+                            className="flex items-center gap-2
+                                cursor-pointer
+                                p-1 w-full
+                                hover:scale-110 hover:opacity-80
+                                active:scale-115
+                            "
+                            onClick={() => cekRotate(label.label)}
+                        >
+                            {label.label}
+                            <span className={`
+                                inline-block transition-all duration-300
+                                ${label.label === "Year" && yearRotate ? "rotate-180 max-h-none" : ""}
+                                ${label.label === "Genre" && genreRotate ? "rotate-180 max-h-none" : ""} 
+                            `}>
+                                ▼
+                            </span>
+                        </button>
+                        <ul className={`
+                            overflow-hidden
+                            transition-all duration-300
+                            absolute top-15 z-50 bg-blue-heading
+                            ${label.label === "Year" && yearRotate ? "max-h-none max-w-none" : "max-h-0 max-w-0"}
+                            ${label.label === "Genre" && genreRotate ? "max-h-none max-w-none" : "max-h-0 max-w-0"}
+                        `}>
+                            {label.child.map((child) => (
+                                <li 
+                                    key={child.id} 
+                                    className="
+                                        border-b-2 m-2 p-3
+                                        text-center cursor-pointer 
+                                        hover:opacity-50 active:opacity-70
+                                        min-w-20
+                                    "
+                                >
+                                    <Link to={child.link}>
+                                        {child.label}
+                                    </Link>
+                                </li>
+                            ))}
+                        </ul>
+                    </>
+                    : 
+                    <Link 
+                        to={label.link} 
+                        className="
+                            p-1 inline-block
+                            hover:scale-110 hover:opacity-80
+                            active:scale-115
+                        "
+                    >
+                        {label.label}
+                    </Link>
+                }
+            </li>
+        );
+    });
 
     /* PENGECEKAN */
     const cekRotate = (label) =>{
@@ -158,6 +220,7 @@ function MainHeader(){
                         px-2 py-1 rounded-lg
                         sm:px-4 text-sm xsm:text-xl
                         hover:opacity-70 active:opacity-50
+                        lg:hidden
                     ">
                         Sign In
                     </button>
@@ -189,8 +252,25 @@ function MainHeader(){
                 `}
             >
                 <ul className="border-2">
-                    {hamburgerNavRender}
+                    {hamburgerNavRenderMobile}
                 </ul>
+            </nav>
+
+            <nav className="hidden lg:flex gap-5">
+                <ul className="flex gap-10 items-center">
+                    {hamburgerNavRenderPc}
+                </ul>
+                <Link to="/SignIn">
+                    <button className="
+                        bg-pink-button 
+                        px-2 py-1 rounded-lg
+                        sm:px-4 text-sm xsm:text-xl
+                        hover:opacity-70 active:opacity-50
+                        hidden lg:flex
+                    ">
+                        Sign In
+                    </button>
+                </Link>
             </nav>
 
         </header>
