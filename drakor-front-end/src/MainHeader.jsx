@@ -105,6 +105,8 @@ function MainHeader(){
                                     <button 
                                         onClick={() => {
                                             setButtonHamburger(false);
+                                            setGenreRotate(false);
+                                            setYearRotate(false);
                                             navigate(child.link);
                                         }}
                                     >
@@ -176,9 +178,13 @@ function MainHeader(){
                                         min-w-20
                                     "
                                 >
-                                    <Link to={child.link}>
+                                    <button onClick={() => {
+                                        setGenreRotate(false);
+                                        setYearRotate(false);
+                                        navigate(child.link);
+                                    }}>
                                         {child.label}
-                                    </Link>
+                                    </button>
                                 </li>
                             ))}
                         </ul>
