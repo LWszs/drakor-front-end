@@ -1,8 +1,8 @@
 
 function Home(){
     return(
-        <main>
-            
+        <main className="bg-black h-[100dvh - 80px]">
+            <p>hello</p>
         </main>
     );
 }
