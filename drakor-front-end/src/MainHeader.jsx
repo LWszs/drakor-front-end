@@ -243,15 +243,13 @@ function MainHeader(){
             <nav 
                 className={`
                     flex justify-end
-                    backdrop-blur-2xl
-                    fixed inset-x-0 top-20
-                    w-dvw h-[calc(100dvh - 80px)]
-                    z-50
+                    absolute right-5 top-23 z-50
                     transition-all duration-300
+                    border-2
                     ${buttonHamburger ? "visible opacity-100" : "invisible opacity-0"}
                 `}
             >
-                <ul className="border-2">
+                <ul>
                     {hamburgerNavRenderMobile}
                 </ul>
             </nav>
