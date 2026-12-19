@@ -1,4 +1,5 @@
 import {Link} from "react-router";
+import RenderList from "./RenderList";
 
 function Home(){
 
@@ -127,12 +128,7 @@ function Home(){
                 </div>
 
             </section>
-            <section className=" text-blue-text p-4 xsm:m-5 xl-40 font-bold">
-                <h2 className="text-2xl mb-10 xl:ml-5 2xl:ml-11">Popular Drama</h2>
-                <ul className="grid grid-cols-2 xsm:grid-cols-3 sm:grid-cols-4 lg:grid-cols-5 justify-items-center gap-4">
-                    {listDramaRender}
-                </ul>
-            </section>
+            <RenderList listData={listDrama} title="Popular Drama"/>
         </main>
     );
 }

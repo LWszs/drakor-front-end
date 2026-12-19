@@ -1,5 +1,5 @@
-import {Link} from "react-router";
 import { useParams } from "react-router";
+import RenderList from "./RenderList";
 
 function ListMovie(){
 
@@ -132,34 +132,8 @@ function ListMovie(){
             allMovies.filter((movie) => movie.year === parseInt(Title))
     ;
 
-    /* Render List */
-    const renderMovie = filteredMovies.map((movie) => {
-        return(
-            <li key={movie.id} className="w-full max-w-62.5 mb-2">
-                <figure>
-                    <Link to={movie.link} className="cursor-pointer active:opacity-80">
-                        <img 
-                            src={movie.image} 
-                            alt={movie.title} 
-                            className="w-full aspect-3/4 mb-2 rounded-lg hover:scale-105"/>
-                        <figcaption className="truncate">
-                            {movie.title}
-                        </figcaption>
-                    </Link>
-                </figure>
-            </li>
-        );
-    });
-
     return(
-        <main className="w-full max-w-full px-4 sm:px-8 py-8">
-            <section className="font-bold text-xs sm:text-sm text-blue-heading truncate">
-                <h2 className="text-2xl md:text-3xl font-bold text-blue-heading mb-6">{Title}</h2>
-                <ul className="grid grid-cols-2 xsm:grid-cols-3 sm:grid-cols-4 lg:grid-cols-5 justify-items-center gap-4 sm:gap-6">
-                    {renderMovie}
-                </ul>
-            </section>
-        </main>
+        <RenderList listData={filteredMovies} title={Title} />
     );
 }
 
