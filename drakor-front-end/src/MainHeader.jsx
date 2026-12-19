@@ -244,7 +244,7 @@ function MainHeader(){
                         bg-pink-button 
                         px-2 py-1 rounded-lg
                         sm:px-4 text-sm xsm:text-xl
-                        hover:opacity-70 active:opacity-50
+                        hover:scale-105 active:scale-110 active:opacity-50
                         lg:hidden
                     ">
                         Sign In
@@ -288,7 +288,7 @@ function MainHeader(){
                         bg-pink-button 
                         px-2 py-1 rounded-lg
                         sm:px-4 text-sm xsm:text-xl
-                        hover:opacity-70 active:opacity-50
+                        hover:scale-105 active:scale-110 active:opacity-50
                         hidden lg:flex
                     ">
                         Sign In
