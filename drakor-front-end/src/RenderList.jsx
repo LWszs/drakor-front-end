@@ -1,17 +1,17 @@
 import {Link} from "react-router";
 
-function RenderList({listData,title}){
+function RenderList({listData,title,imgStyle}){
 
     /* Render List */
     const renderList = listData.map((data) => {
         return(
             <li key={data.id} className="w-full max-w-62.5 mb-2">
                 <figure>
-                    <Link to={data .link} className="cursor-pointer active:opacity-80">
+                    <Link to={data.link} className="cursor-pointer active:opacity-80">
                         <img 
                             src={data.image} 
                             alt={data.title} 
-                            className="w-full aspect-3/4 mb-2 rounded-lg hover:scale-105"/>
+                            className={`${imgStyle ? imgStyle : "w-full aspect-3/4 mb-2 rounded-lg"} hover:scale-105`}/>
                         <figcaption className="truncate">
                             {data.title}
                         </figcaption>

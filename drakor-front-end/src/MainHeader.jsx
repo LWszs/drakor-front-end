@@ -38,7 +38,7 @@ function MainHeader(){
             { id: 7, label: "Slice of Life", link: "/dramaPage/Genre/Slice of Life" },
             { id: 8, label: "Thriller", link: "/dramaPage/Genre/Thriller" }
         ]},
-        {id: 5 , label : "Actor/Actress" , link : "/Actress"},
+        {id: 5 , label : "Actor/Actress" , link : "/actressPage"},
     ];
 
     /* RENDER LIST */

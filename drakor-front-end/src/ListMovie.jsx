@@ -10,7 +10,7 @@ function ListMovie(){
             title: "Business Proposal",
             genre: ["Comedy", "Romance"],
             year: 2022,
-            image: "/KDRAMA COVER/BusinessProposal.jpg",
+            image: "/KDRAMACOVER/BusinessProposal.webp",
             link: "/detailBusinessProposal"
         },
         {
@@ -18,7 +18,7 @@ function ListMovie(){
             title: "Can This Love Be Translated",
             genre: ["Comedy"],
             year: 2026,
-            image: "/KDRAMA COVER/CanThisLoveBeTranslated.jpg",
+            image: "/KDRAMACOVER/CanThisLoveBeTranslated.webp",
             link: "/detailCanThisLoveBeTranslated"
         },
         {
@@ -26,7 +26,7 @@ function ListMovie(){
             title: "Flex X Cop",
             genre: ["Action", "Comedy"],
             year: 2024,
-            image: "/KDRAMA COVER/FlexXCop.jpg",
+            image: "/KDRAMACOVER/FlexXCop.webp",
             link: "/detailFlexXCop"
         },
         {
@@ -34,7 +34,7 @@ function ListMovie(){
             title: "A Shop for Killers Season 2",
             genre: ["Action", "Thriller"],
             year: 2026,
-            image: "/KDRAMA COVER/AShopForKillersSeason2.jpg",
+            image: "/KDRAMACOVER/AShopForKillersSeason2.webp",
             link: "/detailAShopForKillersSeason2"
         },
         {
@@ -42,7 +42,7 @@ function ListMovie(){
             title: "A Shop for Killers",
             genre: ["Action", "Thriller"],
             year: 2024,
-            image: "/KDRAMA COVER/AShopForKillers.jpg",
+            image: "/KDRAMACOVER/AShopForKillers.webp",
             link: "/detailAShopForKillers"
         },
         {
@@ -50,7 +50,7 @@ function ListMovie(){
             title: "Hospital Playlist 2",
             genre: ["Drama", "Slice of Life"],
             year: 2021,
-            image: "/KDRAMA COVER/HospitalPlaylist2.jpg",
+            image: "/KDRAMACOVER/HospitalPlaylist2.webp",
             link: "/detailHospitalPlaylist2"
         },
         {
@@ -58,7 +58,7 @@ function ListMovie(){
             title: "Hospital Playlist",
             genre: ["Slice of Life"],
             year: 2020,
-            image: "/KDRAMA COVER/HospitalPlaylist.jpg",
+            image: "/KDRAMACOVER/HospitalPlaylist.webp",
             link: "/detailHospitalPlaylist"
         },
         {
@@ -66,7 +66,7 @@ function ListMovie(){
             title: "In Your Radiant Season",
             genre: ["Drama"],
             year: 2026,
-            image: "/KDRAMA COVER/InYourRadiantSeason.jpg",
+            image: "/KDRAMACOVER/InYourRadiantSeason.webp",
             link: "/detailInYourRadiantSeason"
         },
         {
@@ -74,7 +74,7 @@ function ListMovie(){
             title: "Itaewon Class",
             genre: ["Drama", "Slice of Life"],
             year: 2020,
-            image: "/KDRAMA COVER/ItaewonClass.jpg",
+            image: "/KDRAMACOVER/ItaewonClass.webp",
             link: "/detailItaewonClass"
         },
         {
@@ -82,7 +82,7 @@ function ListMovie(){
             title: "Alchemy of Souls; Light and Shadow",
             genre: ["Fantasy", "Romance"],
             year: 2022,
-            image: "/KDRAMA COVER/AlchemyOfSoulsLightAndShadow.jpg",
+            image: "/KDRAMACOVER/AlchemyOfSoulsLightAndShadow.webp",
             link: "/detailAlchemyOfSoulsLightAndShadow"
         },
         {
@@ -90,7 +90,7 @@ function ListMovie(){
             title: "Alchemy of Souls",
             genre: ["Fantasy", "Romance"],
             year: 2022,
-            image: "/KDRAMA COVER/AlchemyOfSouls.jpg",
+            image: "/KDRAMACOVER/AlchemyOfSouls.webp",
             link: "/detailAlchemyOfSouls"
         },
         {
@@ -98,7 +98,7 @@ function ListMovie(){
             title: "Hellbound 2",
             genre: ["Fantasy", "Horror"],
             year: 2024,
-            image: "/KDRAMA COVER/Hellbound2.jpg",
+            image: "/KDRAMACOVER/Hellbound2.webp",
             link: "/detailHellbound2"
         },
         {
@@ -106,7 +106,7 @@ function ListMovie(){
             title: "Hellbound",
             genre: ["Horror"],
             year: 2021,
-            image: "/KDRAMA COVER/Hellbound.jpg",
+            image: "/KDRAMACOVER/Hellbound.webp",
             link: "/detailHellbound"
         },
         {
@@ -114,7 +114,7 @@ function ListMovie(){
             title: "All of Us Are Dead",
             genre: ["Horror", "Thriller"],
             year: 2022,
-            image: "/KDRAMA COVER/AllOfUsAreDead.jpg",
+            image: "/KDRAMACOVER/AllOfUsAreDead.webp",
             link: "/detailAllOfUsAreDead"
         }
     ];

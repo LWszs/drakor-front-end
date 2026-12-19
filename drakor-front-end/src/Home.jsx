@@ -8,86 +8,64 @@ function Home(){
         {
             id: 1,
             title: "Can This Love Be Translated",
-            image: "KDRAMA COVER/CanThisLoveBeTranslated.jpg",
+            image: "/KDRAMACOVER/CanThisLoveBeTranslated.webp",
             link: "/detailCanThisLoveBeTranslated"
         },
         {
             id: 2,
             title: "Business Proposal",
-            image: "KDRAMA COVER/BusinessProposal.jpg",
+            image: "/KDRAMACOVER/BusinessProposal.webp",
             link: "/detailBusinessProposal"
         },
         {
             id: 3,
             title: "Hospital Playlist",
-            image: "KDRAMA COVER/HospitalPlaylist.jpg",
+            image: "/KDRAMACOVER/HospitalPlaylist.webp",
             link: "/detailHospitalPlaylist"
         },
         {
             id: 4,
             title: "In Your Radiant Season",
-            image: "KDRAMA COVER/InYourRadiantSeason.jpg",
+            image: "/KDRAMACOVER/InYourRadiantSeason.webp",
             link: "/detailInYourRadiantSeason"
         },
         {
             id: 5,
             title: "Itaewon Class",
-            image: "KDRAMA COVER/ItaewonClass.jpg",
+            image: "/KDRAMACOVER/ItaewonClass.webp",
             link: "/detailItaewonClass"
         },
         {
             id: 6,
             title: "A Shop for Killers",
-            image: "KDRAMA COVER/AShopForKillers.jpg",
+            image: "/KDRAMACOVER/AShopForKillers.webp",
             link: "/detailAShopForKillers"
         },
         {
             id: 7,
             title: "Hellbound",
-            image: "KDRAMA COVER/Hellbound.jpg",
+            image: "/KDRAMACOVER/Hellbound.webp",
             link: "/detailHellbound"
         },
         {
             id: 8,
             title: "Alchemy of Souls",
-            image: "KDRAMA COVER/AlchemyOfSouls.jpg",
+            image: "/KDRAMACOVER/AlchemyOfSouls.webp",
             link: "/detailAlchemyOfSouls"
         },
         {
             id: 9,
             title: "All of Us Are Dead",
-            image: "KDRAMA COVER/AllOfUsAreDead.jpg",
+            image: "/KDRAMACOVER/AllOfUsAreDead.webp",
             link: "/detailAllOfUsAreDead"
         },
         {
             id: 10,
             title: "Flex X Cop",
-            image: "KDRAMA COVER/FlexXCop.jpg",
+            image: "/KDRAMACOVER/FlexXCop.webp",
             link: "/detailFlexXCop"
         }
     ];
-
-    /* RENDER */
-    const listDramaRender = listDrama.map((drama) => {
-        return(
-            <li key={drama.id} className="w-full max-w-62.5 mb-2">
-                <figure>
-                    <Link to={drama.link} className="drama-link">
-                        <img 
-                            src={drama.image} 
-                            alt={drama.title} 
-                            className="w-full aspect-3/4 mb-2 rounded-lg"
-                            height="250"
-                            width="200"
-                        />
-                        <figcaption>
-                            {drama.title}
-                        </figcaption>
-                    </Link>
-                </figure>
-            </li>
-        );
-    });
 
     return(
         <main className="min-h-(calc(100dvh-80px)) flex-col">
