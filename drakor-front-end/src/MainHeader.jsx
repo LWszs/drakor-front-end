@@ -233,7 +233,7 @@ function MainHeader(){
                     navigate("/");
                 }}
             >
-                <h1 className="text-2xl font-bold lg:text-5xl">
+                <h1 className="text-2xl font-bold lg:text-4xl">
                     {"Se\u2764ulMate"}
                 </h1>
             </button>

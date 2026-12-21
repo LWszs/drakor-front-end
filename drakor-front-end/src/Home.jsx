@@ -83,11 +83,11 @@ function Home(){
 
                 <div className="text-white p-4 xsm:m-5 lg:text-3xl lg:space-y-5 xl:ml-40">
 
-                    <h2 className="text-5xl font-bold">
+                    <h2 className="text-3xl font-bold">
                         {"Se\u2764ulMate"}
                     </h2>
 
-                    <p>
+                    <p className="text-2xl">
                         Discover Your Next 
                         <br className="lg:hidden"/>
                         Favorite Drama
