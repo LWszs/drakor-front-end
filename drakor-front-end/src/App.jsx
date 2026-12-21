@@ -1,10 +1,12 @@
 import { Routes , Route} from "react-router"
+import { Toaster } from "sonner";
 import MainLayout from "./Layout/MainLayout"
 import Home from "./Home"
 import ListMovie from "./ListMovie"
 import ListActress from "./ListActress"
 import SignIn from "./SignIn"
-import { Toaster } from "sonner";
+import SignUp from "./SignUp";
+import SignLayout from "./Layout/SignLayout";
 
 function App() {
 
@@ -18,7 +20,11 @@ function App() {
           <Route path="/actressPage" element={<ListActress/>}/>
         </Route>
 
-        <Route path="/SignIn" element={<SignIn/>}/>
+        <Route element={<SignLayout/>}>
+          <Route path="/SignIn" element={<SignIn/>}/>
+          <Route path="/SignUp" element={<SignUp/>}/>
+        </Route>
+
 
       </Routes>
     </>
