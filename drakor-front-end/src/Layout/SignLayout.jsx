@@ -49,7 +49,7 @@ function SignLayout(){
     return(
         <main
             className="
-                h-dvh relative
+                min-h-dvh relative
                 lg:flex lg:justify-center lg:items-center
                 lg:bg-main-signIn lg:bg-center lg:bg-no-repeat lg:bg-cover
             "
