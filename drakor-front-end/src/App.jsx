@@ -7,6 +7,7 @@ import ListActress from "./ListActress"
 import SignIn from "./SignIn"
 import SignUp from "./SignUp";
 import SignLayout from "./Layout/SignLayout";
+import DetailFilm from "./DetailFilm";
 
 function App() {
 
@@ -18,6 +19,7 @@ function App() {
           <Route path="/" element={<Home/>}/>
           <Route path="/dramaPage/:Type/:Title?" element={<ListMovie/>}/>
           <Route path="/actressPage" element={<ListActress/>}/>
+          <Route path="/detailFilm/:judul" element={<DetailFilm/>}/>
         </Route>
 
         <Route element={<SignLayout/>}>
