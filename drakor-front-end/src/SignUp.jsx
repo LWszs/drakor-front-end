@@ -1,7 +1,14 @@
 
 function SignUp(){
+
+    function submit(){
+
+    }
+
     return(
-        <></>
+        <form>
+            
+        </form>
     );
 }
 
