@@ -1,11 +1,14 @@
 import {Link} from "react-router";
 import {FaChevronLeft , FaEye , FaEyeSlash} from "react-icons/fa"
 import {useState} from "react";
+import { toast } from "sonner";
 
 function SignIn(){
 
     /* STATE */
     const [passwordEye , setPasswordEye] = useState(false);
+    const [name , setName] = useState("");
+    const [password , setPassword] = useState("");
 
     /* LIST */
     const listButtonContinue = [
@@ -36,6 +39,20 @@ function SignIn(){
             </button>
         );
     });
+
+    /* FUNCTION */
+    function submit(event){
+        event.preventDefault();
+        const isValidName = /^[a-zA-Z\s]+$/.test(name.trim());
+        const isValidPassword = /^[a-zA-Z\s]+$/.test(password.trim());
+
+        if (!(isValidName)){
+            toast.warning("Username tidak boleh ada simbol");
+        }
+        else if (!(isValidPassword)){
+            toast.warning("Password tidak boleh ada simbol")
+        }
+    }
 
     return(
         <main
@@ -94,7 +111,7 @@ function SignIn(){
 
                     </header>
 
-                    <form action="" className="flex flex-col font-bold w-full sm:w-[80%] md:w-[70%]">
+                    <form onSubmit={(event) => submit(event)} className="flex flex-col font-bold w-full sm:w-[80%] md:w-[70%]">
 
                         <label htmlFor="username" className="text-2xl">Username</label>
                         <input 
@@ -102,7 +119,9 @@ function SignIn(){
                             id="username" 
                             name="username" 
                             required 
-                            placeholder="Enter Your Name" 
+                            placeholder="Enter Your Name"
+                            value={name} 
+                            onChange={(event) => setName(event.target.value)}
                             className="
                                 p-2 text-sm sm:text-xl
                                 border-gray-300 border-2 rounded-lg
@@ -127,7 +146,9 @@ function SignIn(){
                                 name="password" 
                                 minLength="8" 
                                 placeholder="Enter Your Password" 
-                                required 
+                                required
+                                value={password}
+                                onChange={(event) => setPassword(event.target.value)}
                                 className="p-2 text-sm sm:text-xl border-none focus:outline-none"
                             />
                             {passwordEye ? 
