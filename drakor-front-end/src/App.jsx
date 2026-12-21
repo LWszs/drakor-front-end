@@ -22,7 +22,7 @@ function App() {
 
         <Route element={<SignLayout/>}>
           <Route path="/SignIn" element={<SignIn title="Welcome Back" />}/>
-          <Route path="/SignUp" element={<SignUp/>}/>
+          <Route path="/SignUp" element={<SignUp title="Sign Up"/>}/>
         </Route>
 
 

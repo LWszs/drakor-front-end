@@ -27,7 +27,10 @@ function SignIn(){
     }
 
     return(
-        <form onSubmit={(event) => submit(event)} className="flex flex-col font-bold w-full sm:w-[80%] md:w-[70%]">
+        <form 
+            onSubmit={(event) => submit(event)} 
+            className="flex flex-col font-bold w-full sm:w-[80%] md:w-[70%]"
+        >
 
             <label htmlFor="username" className="text-2xl">Username</label>
             <input 
