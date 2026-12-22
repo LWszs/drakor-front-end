@@ -583,7 +583,8 @@ function DetailFilm(){
                         <video
                             key={episodeSekarang}
                             className="rounded-xl bg-black shadow w-full aspect-video xl:aspect-auto xl:w-[60%]"
-                            >
+                            controls
+                        >
                             <source
                                 src={episodeSekarang}
                                 type="video/mp4"
