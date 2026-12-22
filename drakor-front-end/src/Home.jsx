@@ -34,19 +34,13 @@ function Home(){
                 <div className="text-white p-4 xsm:m-5 lg:text-3xl lg:space-y-5 xl:ml-40">
 
                     <h2 className="text-3xl font-bold">
-                        {"Se\u2764ulMate"}
+                        <img src="/titleIconDesc.webp" alt="Title Icon Desc" width={300}/>
                     </h2>
-
-                    <p className="text-2xl">
-                        Discover Your Next 
-                        <br className="lg:hidden"/>
-                        Favorite Drama
-                    </p>
 
                     <Link to="/dramaPage/All Drama">
                         <button className="
-                            bg-pink-button text-black 
-                            px-6 py-2 rounded-lg mt-2 
+                            bg-pink-button text-white
+                            px-6 py-2 rounded-4xl mt-2 w-full
                             xl:px-10 font-bold
                             hover:scale-105 active:scale-110 active:opacity-80
                         ">

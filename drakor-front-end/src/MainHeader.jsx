@@ -234,7 +234,7 @@ function MainHeader(){
                 }}
             >
                 <h1 className="text-2xl font-bold lg:text-4xl">
-                    {"Se\u2764ulMate"}
+                    <img src="titleIcon.webp" alt="title Icon" width={170}/>
                 </h1>
             </button>
 
@@ -242,7 +242,7 @@ function MainHeader(){
                 <Link to="/SignIn">
                     <button className="
                         bg-pink-button 
-                        px-2 py-1 rounded-lg
+                        px-2 py-1 rounded-4xl
                         sm:px-4 text-sm xsm:text-xl
                         hover:scale-105 active:scale-110 active:opacity-50
                         lg:hidden
