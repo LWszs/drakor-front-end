@@ -1,4 +1,5 @@
 import {Link} from "react-router";
+import {FaChevronRight} from "react-icons/fa";
 import RenderList from "./RenderList";
 
 function Home(){
@@ -39,12 +40,13 @@ function Home(){
 
                     <Link to="/dramaPage/All Drama">
                         <button className="
-                            bg-pink-button text-white
+                            backdrop-blur-lg
+                            text-white border
                             px-6 py-2 rounded-4xl mt-2 w-full
-                            xl:px-10 font-bold
+                            xl:px-10 font-bold text-xl
                             hover:scale-105 active:scale-110 active:opacity-80
                         ">
-                            Explore Drama
+                            Explore Drama <FaChevronRight className="inline"/>
                         </button>
                     </Link>
                 </div>

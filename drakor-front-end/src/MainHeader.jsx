@@ -221,8 +221,7 @@ function MainHeader(){
         <header className="
             bg-blue-heading text-white 
             flex justify-between items-center gap-5 
-            p-4 h-20
-            font-bold text-xl 
+            p-4 h-20 text-xl 
             md:text-2xl lg:text-lg xl:text-2xl 
             whitespace-nowrap
         ">
@@ -241,9 +240,9 @@ function MainHeader(){
             <div className="flex items-center gap-5">
                 <Link to="/SignIn">
                     <button className="
-                        bg-pink-button 
-                        px-2 py-1 rounded-4xl
-                        sm:px-4 text-sm xsm:text-xl
+                        border-2 backdrop-blur-lg
+                        px-4 py-1 rounded-4xl
+                        sm:px-4 text-sm
                         hover:scale-105 active:scale-110 active:opacity-50
                         lg:hidden
                     ">
@@ -285,8 +284,8 @@ function MainHeader(){
                 </ul>
                 <Link to="/SignIn">
                     <button className="
-                        bg-pink-button 
-                        px-2 py-1 rounded-lg
+                        border-2
+                        px-2 py-1 rounded-4xl
                         sm:px-4 text-sm xsm:text-xl
                         hover:scale-105 active:scale-110 active:opacity-50
                         hidden lg:flex

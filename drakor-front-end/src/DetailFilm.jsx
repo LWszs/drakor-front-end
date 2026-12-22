@@ -423,7 +423,7 @@ function DetailFilm(){
 
     const renderAktor = objectFilm.pemeran.map((aktor) => {
         return(
-            <li key={aktor.slug} className="w-full max-w-35 sm:max-w-50 justify-self-center lg:justify-self-auto lg:w-45 lg:max-w-none">
+            <li key={aktor.slug} className="w-full max-w-35 sm:max-w-50 justify-self-center xl:justify-self-auto xl:w-45 xl:max-w-none">
                 <Link to={aktor.profil} className="text-center">
                     <img 
                         src={aktor.foto} 
@@ -450,8 +450,8 @@ function DetailFilm(){
     return(
         <div className="flex flex-col justify-center items-center">
             <main className="
-                relative max-w-300 self-stretch lg:self-auto min-w-0
-                min-h-dvh p-4 xsm:m-5 lg:mx-20 
+                relative max-w-300 self-stretch xl:self-auto min-w-0
+                min-h-dvh p-4 xsm:m-5 xl:mx-20 
                 text-blue-text font-bold
             ">
                 <button 
@@ -463,18 +463,18 @@ function DetailFilm(){
                     <FaChevronLeft className="inline"/> Kembali
                 </button>
 
-                <section className="flex flex-col gap-8 lg:gap-0 lg:flex-row justify-between lg:max-h-100 mt-10">
+                <section className="flex flex-col gap-8 xl:gap-0 xl:flex-row justify-between xl:max-h-100 mt-10">
 
-                    <section className="flex flex-col sm:flex-row items-center sm:items-start lg:items-stretch gap-5 sm:gap-8 lg:max-w-[50%]">
+                    <section className="flex flex-col sm:flex-row items-center sm:items-start xl:items-stretch gap-5 sm:gap-8 xl:max-w-[50%]">
 
                         <img
                         src={objectFilm.cover}
                         alt={objectFilm.judul}
-                        className="w-[70%] sm:w-[40%] lg:w-[70%] max-w-75 sm:min-w-50 lg:min-w-62.5 mb-2 rounded-lg text-center"/>
+                        className="w-[70%] sm:w-[40%] xl:w-[70%] max-w-75 sm:min-w-50 xl:min-w-62.5 mb-2 rounded-xl text-center"/>
 
-                        <div className="flex flex-col gap-5 lg:gap-10 h-full w-full min-w-0 sm:flex-1 lg:flex-initial lg:w-auto">
+                        <div className="flex flex-col gap-5 xl:gap-10 h-full w-full min-w-0 sm:flex-1 xl:flex-initial xl:w-auto">
 
-                            <h2 className="text-2xl sm:text-3xl lg:text-4xl flex flex-col gap-3">
+                            <h2 className="text-2xl sm:text-3xl xl:text-4xl flex flex-col gap-3">
                                 <p>{objectFilm.judul}</p>
                                 <p className="text-sm opacity-70">{objectFilm.hangul}</p>
                             </h2>
@@ -562,7 +562,7 @@ function DetailFilm(){
 
                     </section>
 
-                    <section className="flex flex-col gap-4 lg:max-w-100 lg:overflow-auto">
+                    <section className="flex flex-col gap-4 xl:max-w-100 xl:overflow-auto">
                         <h2 className="text-2xl">Sipnosis</h2>
                         <p className="font-semibold text-md">
                             {objectFilm.sinopsis}
@@ -576,13 +576,13 @@ function DetailFilm(){
                 <section ref={watchRef}>
                     <h2 className="mb-4 flex justify-between items-center gap-3">
                         <p className="text-2xl sm:text-3xl">Tonton Drama</p>
-                        <p className="text-sm sm:text-lg bg-blue-heading text-white rounded-2xl p-1 px-2">{judulEpisode}</p>
+                        <p className="text-sm sm:text-xl bg-blue-heading text-white rounded-2xl p-1 px-2">{judulEpisode}</p>
                     </h2>
 
-                    <div className="flex flex-col lg:flex-row gap-5 lg:gap-10">
+                    <div className="flex flex-col xl:flex-row gap-5 xl:gap-10">
                         <video
                             key={episodeSekarang}
-                            className="rounded-xl bg-black shadow w-full aspect-video lg:aspect-auto lg:w-[60%]"
+                            className="rounded-xl bg-black shadow w-full aspect-video xl:aspect-auto xl:w-[60%]"
                             >
                             <source
                                 src={episodeSekarang}
@@ -590,11 +590,11 @@ function DetailFilm(){
                             />
                         </video>
                         
-                        <section className="flex-1 rounded-2xl bg-slate-200 p-2">
+                        <section className="flex-1 rounded-2xl bg-slate-200 p-2 max-h-105s">
 
-                            <h3 className="mb-3 text-lg border-b"> <MdPlaylistPlay className="inline"/> Daftar Episode</h3>  
+                            <h3 className="mb-3 text-xl border-b"> <MdPlaylistPlay className="inline"/> Daftar Episode</h3>  
 
-                            <ol className="flex flex-col gap-2 max-h-96 lg:max-h-167.5 overflow-y-auto">
+                            <ol className="flex flex-col gap-2 max-h-87.5 overflow-y-auto">
                                 {renderEpisode}
                             </ol>   
 
@@ -612,7 +612,7 @@ function DetailFilm(){
                         Klik foto atau nama untuk melihat profil pemeran.
                     </p>
 
-                    <ul className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-x-5 gap-y-7">
+                    <ul className="grid grid-cols-2 sm:grid-cols-3 xl:grid-cols-5 gap-x-5 gap-y-7">
                         {renderAktor}
                     </ul>
                 </section>
