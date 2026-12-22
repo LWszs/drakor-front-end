@@ -5,16 +5,16 @@ function Home(){
 
     /* LIST OF DRAMA */
     const listDrama = [
-        { id: 1, title: "Can This Love Be Translated", image: "/KDRAMACOVER/CanThisLoveBeTranslated.webp", link: "/detailFilm/canThisLoveBeTranslated" },
-        { id: 2, title: "Business Proposal", image: "/KDRAMACOVER/BusinessProposal.webp", link: "/detailFilm/businessProposal" },
-        { id: 3, title: "Hospital Playlist", image: "/KDRAMACOVER/HospitalPlaylist.webp", link: "/detailFilm/hospitalPlaylist" },
-        { id: 4, title: "In Your Radiant Season", image: "/KDRAMACOVER/InYourRadiantSeason.webp", link: "/detailFilm/inYourRadiantSeason" },
-        { id: 5, title: "Itaewon Class", image: "/KDRAMACOVER/ItaewonClass.webp", link: "/detailFilm/itaewonClass" },
-        { id: 6, title: "A Shop for Killers", image: "/KDRAMACOVER/AShopForKillers.webp", link: "/detailFilm/aShopForKillers" },
+        { id: 1, title: "Can This Love Be Translated", image: "/KDRAMACOVER/CanThisLoveBeTranslated.webp", link: "/detailFilm/can-this-love-be-translated" },
+        { id: 2, title: "Business Proposal", image: "/KDRAMACOVER/BusinessProposal.webp", link: "/detailFilm/business-proposal" },
+        { id: 3, title: "Hospital Playlist", image: "/KDRAMACOVER/HospitalPlaylist.webp", link: "/detailFilm/hospital-playlist" },
+        { id: 4, title: "In Your Radiant Season", image: "/KDRAMACOVER/InYourRadiantSeason.webp", link: "/detailFilm/in-your-radiant-season" },
+        { id: 5, title: "Itaewon Class", image: "/KDRAMACOVER/ItaewonClass.webp", link: "/detailFilm/itaewon-class" },
+        { id: 6, title: "A Shop for Killers", image: "/KDRAMACOVER/AShopForKillers.webp", link: "/detailFilm/a-shop-for-killers" },
         { id: 7, title: "Hellbound", image: "/KDRAMACOVER/Hellbound.webp", link: "/detailFilm/hellbound" },
-        { id: 8, title: "Alchemy of Souls", image: "/KDRAMACOVER/AlchemyOfSouls.webp", link: "/detailFilm/alchemyOfSouls" },
-        { id: 9, title: "All of Us Are Dead", image: "/KDRAMACOVER/AllOfUsAreDead.webp", link: "/detailFilm/allOfUsAreDead" },
-        { id: 10, title: "Flex X Cop", image: "/KDRAMACOVER/FlexXCop.webp", link: "/detailFilm/flexXCop" }
+        { id: 8, title: "Alchemy of Souls", image: "/KDRAMACOVER/AlchemyOfSouls.webp", link: "/detailFilm/alchemy-of-souls" },
+        { id: 9, title: "All of Us Are Dead", image: "/KDRAMACOVER/AllOfUsAreDead.webp", link: "/detailFilm/all-of-us-are-dead" },
+        { id: 10, title: "Flex X Cop", image: "/KDRAMACOVER/FlexXCop.webp", link: "/detailFilm/flex-x-cop" }
     ];
 
     return(
